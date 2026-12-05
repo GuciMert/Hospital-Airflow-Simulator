@@ -33,14 +33,6 @@ Equations, assumptions, limits and the 41 references are on the page itself, und
 | `goldfish_review_report.md` | The review of December 2026: every finding and what was done about it. |
 | `docs/screenshot.png` | The picture above. |
 
-## Publishing on GitHub
-
-1. Create a repository and put the contents of this folder into it: on github.com with "Add file", "Upload files", or with `git init`, a commit and a push.
-2. In the repository open Settings, then Pages. Choose "Deploy from a branch", the branch `main` and the folder `/ (root)`, and save.
-3. A minute or so later the page is at `https://<user>.github.io/<repository>/`.
-
-`index.html` is committed so that nothing has to be built on GitHub. The empty file `.nojekyll` tells GitHub Pages to serve the files as they are.
-
 ## Build
 
 ```
