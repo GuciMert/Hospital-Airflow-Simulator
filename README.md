@@ -1,6 +1,5 @@
 # Hospital Airflow Simulator
 
-![The simulator three minutes after the exhaust fan has stopped, with an anteroom](docs/screenshot.png)
 
 A browser model of one negative-pressure isolation room for airborne infection (an AII room), the corridor outside it and, if chosen, an anteroom between the two. It answers one question: does the room keep a patient's aerosol out of the corridor, and what changes when the exhaust fan stops or a door opens?
 
